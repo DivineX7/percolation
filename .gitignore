@@ -1,0 +1,8 @@
+.godot/
+.herenow/
+build/
+.env
+.env.*
+export_credentials.cfg
+*.exe
+*.lnk

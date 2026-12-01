@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://burning_tree_fire"]
+
+[ext_resource type="Script" path="res://scripts/burning_tree_fire.gd" id="1_fire"]
+
+[node name="BurningTreeFire" type="Node3D"]
+script = ExtResource("1_fire")
