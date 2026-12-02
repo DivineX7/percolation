@@ -23,6 +23,8 @@ const FIRE_START_MARKER_MIN_SIZE := 34.0
 const FIRE_START_MARKER_MAX_SIZE := 64.0
 const FIRE_START_MARKER_FIELD_FRACTION := 0.055
 const DISCORD_PROFILE_URL := "https://discord.com/users/222575994026983424"
+const CONTACT_EMAIL := "info@divine-labs.link"
+const MORE_PROJECTS_URL := "https://divine-labs.link/"
 const PERCENT_STEP := 0.01
 const MASSIVE_PERCENT_STEP := 0.0001
 const SLIDER_WIDTH := 720.0
@@ -749,6 +751,21 @@ func _build_info_popup() -> void:
 	creator_name.add_theme_font_size_override("font_size", 16)
 	creator_name.add_theme_color_override("font_color", Color.WHITE)
 	creator_row.add_child(creator_name)
+
+	_add_info_contact_link(creator_row, "EmailLink", CONTACT_EMAIL, "mailto:" + CONTACT_EMAIL)
+	_add_info_contact_link(creator_row, "MoreProjectsLink", "More Projects", MORE_PROJECTS_URL)
+
+
+func _add_info_contact_link(row: HBoxContainer, link_name: String, text: String, uri: String) -> void:
+	row.add_child(VSeparator.new())
+	var link := LinkButton.new()
+	link.name = link_name
+	link.text = text
+	link.uri = uri
+	link.focus_mode = Control.FOCUS_ALL
+	link.add_theme_font_size_override("font_size", 16)
+	link.add_theme_color_override("font_color", Color(0.68, 0.86, 1.0))
+	row.add_child(link)
 
 
 func _on_slider_value_changed(value: float) -> void:
