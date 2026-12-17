@@ -2,6 +2,8 @@
 
 [**Play in your browser**](https://divinex7.github.io/percolation/)
 
+More projects on [Divine Labs](https://divine-labs.link/).
+
 A Godot minigame about a simple question: **How many cells need to be occupied before a connected path can cross the grid?**
 
 Built with Godot and GDScript. The editable Godot project is on `main`; the browser build is served from `gh-pages`.
